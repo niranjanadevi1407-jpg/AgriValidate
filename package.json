@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start": "concurrently \"npm.cmd --prefix backend start\" \"npm.cmd --prefix host-app start\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
